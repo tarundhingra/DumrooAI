@@ -29,5 +29,3 @@ The "Ask in English" tab needs a `GEMINI_API_KEY` environment variable (or `.str
 Please don't commit the key. The other features work without it.
 
 See `DESIGN.md` for my choices and their limits, and `DEMO.md` for sample output.
-
-Data: Coherent Data Set by MITRE, CC BY 4.0. It is not included here.
